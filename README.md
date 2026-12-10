@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I'm Seth Smithey
 
-<!--
-**Smithey-Lab/Smithey-Lab** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Cybersecurity engineer at the Angelo State Regional Security Operations Center, based in San Angelo, Texas. Computer science graduate of Arizona State University.
 
-Here are some ideas to get you started:
+## Projects
+- [wifirecon-windows](https://github.com/Smithey-Lab/wifirecon-windows) — Windows wireless survey and inventory desktop app with IE parsing, spectrum analysis, detection rules, and site surveys.
+- [powershell-deobfuscator](https://github.com/Smithey-Lab/powershell-deobfuscator) — Browser-local PowerShell deobfuscation and behavior analysis, with no command execution or payload uploads.
+- [captcha-inspector](https://github.com/Smithey-Lab/captcha-inspector) — Disposable browser and evidence analysis for suspicious CAPTCHA pages.
+- [url-ip-checker](https://github.com/Smithey-Lab/url-ip-checker) — Rate-limited DNS, TCP, HTTP, TLS, ping and traceroute diagnostics.
+- [homelab-panel](https://github.com/Smithey-Lab/homelab-panel) — Self-hosted homelab monitoring board that reduces Proxmox, UniFi, Wazuh, Splunk, Pi-hole and more to checks, so you can see fast if anything is wrong.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+
+
+
+
+
+
+
